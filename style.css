@@ -153,48 +153,46 @@ g[id^="BudGroup"] g[id^="BudGroup"] g[id^="Bud"],
 
 .modal-overlay {
     display: none; 
-    position: fixed;
-    z-index: 1000;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.7);
+    position: fixed; 
+    top: 0; left: 0; 
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.9); /* Fondo más oscuro para que resalte la carta */
+    z-index: 9999;
     justify-content: center;
     align-items: center;
-}
+  }
 
-.modal-content {
+  .modal-content {
     position: relative;
-    padding: 20px;
-    background: rgba(255, 255, 255, 0);
-    border-radius: 8px;
-    max-width: 40%;
-    max-height: 40%;
-}
+    width: 95%; /* Casi todo el ancho del celular */
+    max-width: 500px; /* Pero que no se vea gigante en tablets */
+    background: white;
+    padding: 5px; /* Poquito margen blanco */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  }
 
-.modal-content img {
+  .modal-content img {
+    width: 100%; /* La imagen ocupa todo el ancho disponible */
+    height: auto; /* Mantiene su forma sin estirarse feo */
     display: block;
-    width: 60%;
-    height: auto;
-    margin-left: 120px;
-    border-radius: 20px;
-    margin-top: -200px !important;
-}
+    border-radius: 5px;
+  }
 
-.close-button {
+  .close-button {
     position: absolute;
     top: -15px;
     right: -15px;
-    background: white;
-    color: #333;
+    background: #e74c3c;
+    color: white;
+    border: 2px solid white;
     border-radius: 50%;
-    width: 30px;
-    height: 30px;
-    font-size: 24px;
-    font-weight: bold;
+    width: 35px;
+    height: 35px;
+    line-height: 32px;
     text-align: center;
-    line-height: 30px;
+    font-size: 24px;
     cursor: pointer;
-    border: 1px solid #ccc;
-}
+    font-family: Arial, sans-serif;
+    z-index: 10000;
+  }
