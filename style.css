@@ -1,0 +1,200 @@
+ @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pinyon+Script&display=swap');
+* {
+  padding: 0;
+  margin: 0;
+  background: #131b21;
+  font-family: "Indie Flower";
+}
+
+body, * {
+  cursor: url('4.png'), auto !important;
+  margin-top: 20px;
+  
+}
+
+.container {
+  display: flex;
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+}
+
+svg#flower-frame {
+  height: 90vh;
+  width: 100%;
+}
+
+#Footer_group_1_,
+[id^="PinkFlowerGroup"],
+[id^="BaseGroup"] path,
+[id^="LeafGroup"] path,
+path[id^="Stroke"],
+g[id^="BudGroup"] g[id^="BudGroup"] g[id^="Bud"],
+#Bud8_1_,
+#Bud10_1_,
+#Bud23_1_,
+#Bud26_1_,
+[id^="Dots"],
+[id^="Flourish"] {
+  visibility: hidden;
+}
+
+.content {
+  margin-top: -60vh;
+  background-color: transparent;
+}
+
+.title {
+  color: #ff0033; /* Título en Rojo */
+  text-align: center;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2.9vw;  
+  background-color: transparent;
+  margin: 0;
+  margin-top: 60px;
+}
+
+.description {
+  color: #ff99aa; /* Descripción en Rosa suave */
+  text-align: center;
+  font-weight: 300;
+  font-size: 2.4vw; 
+  background-color: transparent;
+  margin: 0;
+}
+
+.boton {
+  font-size: 1.2em; 
+  padding: 10px 15px; 
+  margin: 20px auto;  
+  border: none;
+  background-color: #ff0033; /* Fondo del botón Rojo */
+  color: white; /* Texto del botón Blanco */
+  cursor: pointer;
+  border-radius: 50px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+  display: block; 
+  width: 50%;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 6vw; 
+  }
+  
+  .description {
+    font-size: 3vw; 
+  }
+  
+  .boton {
+    font-size: 1em;
+    width: 80%; 
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 7vw; 
+  }
+  
+  .description {
+    font-size: 5vw;
+  }
+
+  .boton {
+    font-size: 0.8em;  
+    width: 70%; 
+  }
+}
+
+/* --- Animación de Ondas de Música --- */
+
+.music-waves {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 30px;
+  margin-top: 15px; /* Separación del botón */
+  gap: 4px; /* Espacio entre barritas */
+}
+
+.music-waves span {
+  display: block;
+  width: 5px; /* Grosor de la barrita */
+  height: 10px;
+  background: #ff0033; /* Color rojo san valentin */
+  animation: audio-wave 1s infinite ease-in-out;
+  border-radius: 10px;
+}
+
+/* Animamos cada barra con un retraso diferente para que parezca música real */
+.music-waves span:nth-child(1) { animation-delay: 0.1s; }
+.music-waves span:nth-child(2) { animation-delay: 0.3s; }
+.music-waves span:nth-child(3) { animation-delay: 0.5s; }
+.music-waves span:nth-child(4) { animation-delay: 0.2s; }
+.music-waves span:nth-child(5) { animation-delay: 0.4s; }
+
+@keyframes audio-wave {
+  0% {
+    height: 5px;
+    opacity: 0.5;
+  }
+  50% {
+    height: 25px; /* Altura máxima al "sonar" */
+    opacity: 1;
+  }
+  100% {
+    height: 5px;
+    opacity: 0.5;
+  }
+}
+
+
+.modal-overlay {
+    display: none; 
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    position: relative;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0);
+    border-radius: 8px;
+    max-width: 40%;
+    max-height: 40%;
+}
+
+.modal-content img {
+    display: block;
+    width: 60%;
+    height: auto;
+    margin-left: 120px;
+    border-radius: 20px;
+    margin-top: -200px !important;
+}
+
+.close-button {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    background: white;
+    color: #333;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 30px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+}
